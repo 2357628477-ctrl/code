@@ -1,11 +1,22 @@
 {
-    "files.associations": {
-        "stdio.h": "c",
-        "iostream": "cpp",
-        "random": "cpp",
-        "cmath": "cpp",
-        "complex": "cpp",
-        "ostream": "cpp",
-        "ratio": "cpp"
+  "files.associations": {
+    "stdio.h": "c",
+    "iostream": "cpp",
+    "random": "cpp",
+    "math": "cpp",
+    "complex": "cpp",
+    "ostream": "cpp",
+    "ratio": "cpp"
+  },
+  "C_Cpp.errorSquiggles": "disabled",
+  "json.schemas": [
+    {
+      "fileMatch": [
+        "/.markdownlint.json",
+        ".markdownlint.json",
+        ".markdownlint.jsonc"
+      ],
+      "url": "https://json.schemastore.org/markdownlint"
     }
+  ]
 }

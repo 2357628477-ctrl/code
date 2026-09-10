@@ -3,23 +3,23 @@
 
 typedef int ElemType;
 
-// å£°æ˜Žé“¾è¡¨èŠ‚ç‚¹
+// ´´½¨Á´±í½Úµã
 typedef struct node
 {
     ElemType data;
-    struct node *next; // å­˜ä¸‹ä¸€ä¸ªé“¾è¡¨èŠ‚ç‚¹åœ°å€
+    struct node *next; //
 } Node;
 
-// åˆå§‹åŒ–é“¾è¡¨
+// ´´½¨Á´±í
 Node *initList()
 {
-    Node *head = (Node *)malloc(sizeof(Node)); // å¼€è¾Ÿä¸€ä¸ªé“¾è¡¨èŠ‚ç‚¹
+    Node *head = (Node *)malloc(sizeof(Node)); // head
     head->data = 0;
     head->next = NULL;
     return head;
 }
 
-// å¤´æ’æ³•
+// Í·²å
 int insertHead(Node *L, ElemType e)
 {
     Node *p = (Node *)malloc(sizeof(Node));
@@ -29,7 +29,7 @@ int insertHead(Node *L, ElemType e)
     return 1;
 }
 
-// éåŽ†
+// ´òÓ¡Á´±í
 void listNode(Node *L)
 {
     Node *p = L->next;
@@ -41,7 +41,7 @@ void listNode(Node *L)
     printf("\n");
 }
 
-// èŽ·å¾—å°¾éƒ¨èŠ‚ç‚¹
+// »ñÈ¡Á´±íÎ²½Úµã
 Node *get_tail(Node *L)
 {
     Node *p = L;
@@ -52,7 +52,7 @@ Node *get_tail(Node *L)
     return p;
 }
 
-// å°¾æ’æ³•
+// Î²²å
 Node *insertTail(Node *tail, ElemType e)
 {
     Node *p = (Node *)malloc(sizeof(Node));
@@ -62,7 +62,7 @@ Node *insertTail(Node *tail, ElemType e)
     return p;
 }
 
-// æŒ‡å®šä½å­æ’å…¥æ•°æ®
+// Ö¸¶¨Î»ÖÃ²åÈëÊý¾Ý
 int insertNode(Node *L, int pos, ElemType e)
 {
     Node *p = L;
@@ -84,7 +84,7 @@ int insertNode(Node *L, int pos, ElemType e)
     return 1;
 }
 
-// åˆ é™¤èŠ‚ç‚¹
+// É¾³ý½Úµã
 int deleteNode(Node *L, int pos)
 {
     Node *p = L;
@@ -101,19 +101,19 @@ int deleteNode(Node *L, int pos)
 
     if (p->next == NULL)
     {
-        printf("è¦åˆ é™¤çš„ä½ç½®é”™è¯¯\n");
+        printf("ÒªÉ¾³ýµÄÎ»ÖÃ´íÎó\n");
         return 0;
     }
-    // qæŒ‡å‘è¦åˆ é™¤çš„èŠ‚ç‚¹
+    //
     Node *q = p->next;
-    // è®©è¦åˆ é™¤çš„èŠ‚ç‚¹çš„å‰é©±æŒ‡å‘è¦åˆ é™¤èŠ‚ç‚¹çš„åŽç»§
+    //
     p->next = q->next;
-    // é‡Šæ”¾è¦åˆ é™¤èŠ‚ç‚¹çš„å†…å­˜
+    //
     free(q);
     return 1;
 }
 
-// èŽ·å–é“¾è¡¨é•¿åº¦
+// »ñÈ¡Á´±í³¤¶È
 int listLenth(Node *L)
 {
     Node *p = L;
@@ -126,7 +126,7 @@ int listLenth(Node *L)
     return len;
 }
 
-// é‡Šæ”¾é“¾è¡¨
+// ÊÍ·ÅÁ´±í
 void freeList(Node *L)
 {
     Node *p = L->next;
@@ -141,7 +141,7 @@ void freeList(Node *L)
     L->next = NULL;
 }
 
-// å¯»æ‰¾å€’æ•°ç¬¬kä¸ªèŠ‚ç‚¹ ï¼ˆåŒæŒ‡é’ˆï¼‰
+// »ñÈ¡Á´±íµ¹ÊýµÚk¸ö½Úµã
 int findNodeFS(Node *L, int k)
 {
     Node *fast = L->next;
@@ -158,12 +158,12 @@ int findNodeFS(Node *L, int k)
         slow = slow->next;
     }
 
-    printf("å€’æ•°ç¬¬%dä¸ªèŠ‚ç‚¹çš„å€¼ä¸º: %d\n", k, slow->data);
+    printf("µ¹ÊýµÚ%d¸ö½ÚµãµÄÖµÎª: %d\n", k, slow->data);
     return 1;
 }
 
-//åè½¬é“¾è¡¨
-Node* reverseList(Node* head)
+// Á´±í·´×ª
+Node *reverseList(Node *head)
 {
     Node *first = NULL;
     Node *second = head->next;
@@ -182,7 +182,7 @@ Node* reverseList(Node* head)
     return hd;
 }
 
-//åˆ é™¤é“¾è¡¨ä¸­é—´èŠ‚ç‚¹
+// É¾³ýÁ´±íÖÐ¼ä½Úµã
 int delMiddleNode(Node *head)
 {
     Node *fast = head->next;
@@ -201,7 +201,7 @@ int delMiddleNode(Node *head)
 
 int main()
 {
-    // åˆ›å»ºé“¾è¡¨list
+    //
     Node *list = initList();
     insertHead(list, 10);
     insertHead(list, 20);
@@ -221,10 +221,10 @@ int main()
     listNode(list);
 
     findNodeFS(list, 3);
-    
+
     printf("%d\n", listLenth(list));
-    //freeList(list);
-    //printf("%d\n", listLenth(list));
+    // freeList(list);
+    // printf("%d\n", listLenth(list));
 
     Node *reverse = reverseList(list);
     listNode(reverse);

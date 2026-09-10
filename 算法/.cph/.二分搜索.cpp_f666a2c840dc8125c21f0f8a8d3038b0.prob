@@ -1,0 +1,1 @@
+{"name":"Local: 二分搜索","url":"d:\\code\\算法\\二分搜索.cpp","tests":[{"id":1776943445973,"input":"4 7\n20 15 10 17","output":""},{"id":1776943458223,"input":"5 20\n4 42 40 26 46","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\code\\算法\\二分搜索.cpp","group":"local","local":true}
